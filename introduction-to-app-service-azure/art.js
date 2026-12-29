@@ -2,7 +2,8 @@
 // identically as an <img>. Shapes are drawn on a 1080-wide canvas mental model.
 import fs from 'node:fs'
 
-export const root = 'private/app-service/'
+import { privateFolder } from '../../studio/system/api.js'
+export const root = privateFolder() + '/'
 fs.mkdirSync(root, { recursive: true })
 const b64 = (f) =>
   fs.readFileSync(root + 'fonts/' + f + '-sub.ttf').toString('base64')
@@ -464,7 +465,8 @@ export function insightsPoints(n = 24) {
 export function insightsCard(name = 'insights') {
   const w = 920,
     h = 560
-  const pts = insightsPoints().map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`)
+  const raw = insightsPoints(),
+    pts = raw.map(([x, y]) => `${x.toFixed(1)} ${(y - 40).toFixed(1)}`)
   return write(
     name,
     w,
@@ -637,4 +639,86 @@ export function generateAll() {
     plan: planBar(),
     swap: swapArrows(),
   }
+}
+
+// ---------- v2 additions ----------
+export function phoneScreen(name = 'screen-phone') {
+  const w = 414,
+    h = 870
+  return write(
+    name,
+    w,
+    h,
+    `<defs>${grad('g', '#3fb2ff', '#0f6cbd')}${grad('g2', '#8a5cf0', '#7a3fd6')}</defs>
+    ${r(0, 0, w, 150, 0, 'url(#g)')}
+    ${r(0, 130, w, 20, 0, 'url(#g)')}
+    ${tx(28, 62, 20, 'my-app.azurewebsites.net', { fill: '#dbeaff', weight: 600 })}
+    ${tx(28, 104, 34, 'Contoso', { fill: C.white, weight: 800, font: 'M', ls: -1 })}
+    ${c(352, 80, 30, C.white, 'fill-opacity=".2"')}${icon('user', 338, 66, 28, C.white, 2.2)}
+    ${r(24, 182, w - 48, 190, 26, 'url(#g2)')}
+    ${tx(48, 232, 24, 'Weekly report', { fill: '#efe3ff', weight: 600 })}
+    ${tx(48, 292, 56, '12,480', { fill: C.white, weight: 800, font: 'M', ls: -2 })}
+    ${tx(48, 334, 22, 'requests  ·  ↑ 8.4%', { fill: '#e3d3ff', weight: 600 })}
+    ${r(258, 240, 124, 96, 20, C.white, 'fill-opacity=".16"')}
+    ${icon('chart', 282, 262, 72, C.white, 2.2)}
+    ${[0, 1, 2, 3].map((i) => r(24, 400 + i * 104, w - 48, 88, 22, i % 2 ? C.purpleLight : C.bluePale)).join('')}
+    ${[0, 1, 2, 3].map((i) => c(66, 444 + i * 104, 24, i % 2 ? C.purple : C.blue)).join('')}
+    ${['globe', 'code', 'shield', 'bolt'].map((n, i) => icon(n, 52, 430 + i * 104, 28, C.white, 2.2)).join('')}
+    ${['Web app', 'REST API', 'HTTPS on', 'Autoscale'].map((t, i) => tx(106, 440 + i * 104, 26, t, { weight: 700 })).join('')}
+    ${['Live', 'v2', 'TLS 1.3', '1 → 4'].map((t, i) => tx(106, 470 + i * 104, 20, t, { fill: C.muted, weight: 500 })).join('')}
+    ${r(0, h - 90, w, 90, 0, C.white)}
+    ${['globe', 'chart', 'user'].map((n, i) => icon(n, 70 + i * 137, h - 62, 34, i === 1 ? C.blue : '#9fb3d9', 2.2)).join('')}
+    `,
+  )
+}
+
+export function cardFace(title, sub, color = C.blue, name = 'card') {
+  const w = 390,
+    h = 132
+  return write(
+    'card-' + name,
+    w,
+    h,
+    `<defs>${grad('g', '#3fb2ff', '#0f6cbd')}</defs>
+    ${r(0, 0, w, h, 0, C.white)}
+    ${r(0, 0, 18, h, 0, color)}
+    ${c(74, 60, 34, C.blueLight)}
+    ${icon('check', 54, 40, 40, color, 2.6)}
+    ${tx(128, 56, 32, esc(title), { weight: 800 })}
+    ${tx(128, 96, 24, esc(sub), { fill: C.muted, weight: 500 })}
+    `,
+  )
+}
+
+export function insightsChart(name = 'insights-chart') {
+  const w = 920,
+    h = 470
+  const raw = insightsPoints(),
+    pts = raw.map(([x, y]) => `${x.toFixed(1)} ${(y - 40).toFixed(1)}`)
+  return write(
+    name,
+    w,
+    h,
+    `<defs>${shadow('s', 18, 28, 0.15)}${grad('g', '#3fb2ff', '#0f6cbd')}${grad('fill', '#3fb2ff', '#0f6cbd', true)}</defs>
+    <g filter="url(#s)">${r(6, 6, w - 12, h - 12, 36, C.white, `stroke="${C.line}" stroke-width="3"`)}</g>
+    ${tx(40, 58, 32, 'Application Insights', { weight: 800 })}
+    ${c(w - 60, 46, 9, '#2bb673')}${tx(w - 80, 55, 22, 'Live', { fill: '#17865b', weight: 700, anchor: 'end' })}
+    ${[0, 1, 2, 3, 4].map((i) => ln(70, 110 + i * 70, 870, 110 + i * 70, '#e8eef7', 2)).join('')}
+    ${[0, 1, 2, 3, 4, 5, 6].map((i) => ln(70 + i * 133.3, 110, 70 + i * 133.3, 390, '#f1f5fa', 2)).join('')}
+    <polygon points="70 390 ${pts.join(' ')} 870 390" fill="url(#fill)" fill-opacity=".18"/>
+    <polyline points="${pts.join(' ')}" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    `,
+  )
+}
+
+export function tierBar(name, label, code, color) {
+  const w = 170,
+    h = 70
+  return write(
+    'tierbar-' + name,
+    w,
+    h,
+    `${tx(w / 2, 30, 24, esc(code), { fill: color, weight: 800, anchor: 'middle', ls: 1 })}
+    ${tx(w / 2, 60, 26, esc(label), { weight: 700, anchor: 'middle' })}`,
+  )
 }
