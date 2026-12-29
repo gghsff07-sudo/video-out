@@ -1,0 +1,101 @@
+{
+  "file": "film.mp4",
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "avg_frame_rate": "30/1",
+    "duration": "144.766667"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "avg_frame_rate": "0/0",
+    "duration": "144.768000"
+  },
+  "bytes": 28925992,
+  "engine": "OpenAI Whisper tiny (CPU) \u2014 fallback verifier; HuggingFace returned 429 for the studio's faster-whisper model",
+  "transcript": "So you've built a container. Now what? Azure Container Apps is the serverless way to run containers in the cloud, without managing a single server. Running containers yourself means clusters, virtual machines, upgrades, hatching, and load balancers before you've written a single line of app code. Azure Container Apps flips that around. You bring the container. Azure handles the servers, the orchestration, the scaling, and the upgrades. Package any app in any language or framework into a container. Then pull it from Docker Hub, Azure Container Registry, or any public or private registry. Traffic Spice. Your app scales out instantly on HTTP requests, CPU and memory, or any K to scalar. Traffic stops? It scales all the way down to zero, and you pay nothing while it sleeps. Turn on Ingress, and you get built in HTTPS, a ready -made domain, and TLS certificates, with no load balancer to configure. Need it private? Internal Ingress gives you service discovery inside your environment. Every deployment creates an immutable revision, testing a new version, split traffic, say 8020, between revisions, watch the metrics, and roll back instantly if something looks wrong. Need to run a task instead of a service? Container Apps jobs run on demand, on a schedule, or triggered by events, and exit when the work is done. Building Micro Services? Bill and Dapper APIs handle service to service calls, publish and subscribe messaging, and state management. Say your services stay small and simple. Security is built in. Managed identities connect to Azure resources without storing secrets, your app secret state protected, and you can deploy straight into your own virtual network. Every log in metric flows into Azure log analytics and application insights, so you always know exactly what your apps are doing. Getting started takes one command. Easy Container App builds your image, creates the environment, deploys your app, and hands you a live URL in minutes. As your container apps, bring your container, skip the servers, scale to zero, and pay only when it runs. Thanks for watching. Thank you.",
+  "lines": [
+    {
+      "at": 0.4,
+      "expected": "So you've built a container. Now what? Azure Container Apps is the serverless way to run containers in the cloud, without managing a single server.",
+      "heard": "So you've built a container. Now what? Azure Container Apps is the serverless way to run containers in the cloud, without managing a single server.",
+      "score": 1.0
+    },
+    {
+      "at": 9.966666666666667,
+      "expected": "Running containers yourself means clusters, virtual machines, upgrades, patching, and load balancers, before you've written a single line of app code.",
+      "heard": "Running containers yourself means clusters, virtual machines, upgrades, hatching, and load balancers before you've written a single line of app code.",
+      "score": 0.955
+    },
+    {
+      "at": 20.166666666666668,
+      "expected": "Azure Container Apps flips that around. You bring the container. Azure handles the servers, the orchestration, the scaling, and the upgrades.",
+      "heard": "Azure Container Apps flips that around. You bring the container. Azure handles the servers, the orchestration, the scaling, and the upgrades.",
+      "score": 1.0
+    },
+    {
+      "at": 29.5,
+      "expected": "Package any app, in any language or framework, into a container. Then pull it from Docker Hub, Azure Container Registry, or any public or private registry.",
+      "heard": "Package any app in any language or framework into a container. Then pull it from Docker Hub, Azure Container Registry, or any public or private registry.",
+      "score": 1.0
+    },
+    {
+      "at": 40.36666666666667,
+      "expected": "Traffic spikes? Your app scales out instantly, on HTTP requests, CPU and memory, or any KEDA scaler. Traffic stops? It scales all the way down to zero, and you pay nothing while it sleeps.",
+      "heard": "Traffic Spice. Your app scales out instantly on HTTP requests, CPU and memory, or any K to scalar. Traffic stops? It scales all the way down to zero, and you pay nothing while it sleeps.",
+      "score": 0.912
+    },
+    {
+      "at": 54.2,
+      "expected": "Turn on ingress and you get built-in HTTPS, a ready-made domain, and TLS certificates, with no load balancer to configure. Need it private? Internal ingress gives you service discovery inside your environment.",
+      "heard": "Turn on Ingress, and you get built in HTTPS, a ready -made domain, and TLS certificates, with no load balancer to configure. Need it private? Internal Ingress gives you service discovery inside your environment.",
+      "score": 1.0
+    },
+    {
+      "at": 68.13333333333334,
+      "expected": "Every deployment creates an immutable revision. Testing a new version? Split traffic, say eighty twenty, between revisions, watch the metrics, and roll back instantly if something looks wrong.",
+      "heard": "Every deployment creates an immutable revision, testing a new version, split traffic, say 8020, between revisions, watch the metrics, and roll back instantly if something looks wrong.",
+      "score": 0.929
+    },
+    {
+      "at": 80.2,
+      "expected": "Need to run a task instead of a service? Container Apps Jobs run on demand, on a schedule, or triggered by events, and exit when the work is done.",
+      "heard": "Need to run a task instead of a service? Container Apps jobs run on demand, on a schedule, or triggered by events, and exit when the work is done.",
+      "score": 1.0
+    },
+    {
+      "at": 89.83333333333333,
+      "expected": "Building microservices? Built-in Dapr APIs handle service-to-service calls, publish and subscribe messaging, and state management, so your services stay small and simple.",
+      "heard": "Building Micro Services? Bill and Dapper APIs handle service to service calls, publish and subscribe messaging, and state management. Say your services stay small and simple.",
+      "score": 0.8
+    },
+    {
+      "at": 101.23333333333333,
+      "expected": "Security is built in. Managed identities connect to Azure resources without storing secrets, your app secrets stay protected, and you can deploy straight into your own virtual network.",
+      "heard": "Security is built in. Managed identities connect to Azure resources without storing secrets, your app secret state protected, and you can deploy straight into your own virtual network.",
+      "score": 0.929
+    },
+    {
+      "at": 112.8,
+      "expected": "Every log and metric flows into Azure Log Analytics and Application Insights, so you always know exactly what your apps are doing.",
+      "heard": "Every log in metric flows into Azure log analytics and application insights, so you always know exactly what your apps are doing.",
+      "score": 0.955
+    },
+    {
+      "at": 121.3,
+      "expected": "Getting started takes one command. AZ container app up builds your image, creates the environment, deploys your app, and hands you a live URL in minutes.",
+      "heard": "Getting started takes one command. Easy Container App builds your image, creates the environment, deploys your app, and hands you a live URL in minutes.",
+      "score": 0.923
+    },
+    {
+      "at": 131.3,
+      "expected": "Azure Container Apps. Bring your container, skip the servers, scale to zero, and pay only when it runs. Thanks for watching.",
+      "heard": "As your container apps, bring your container, skip the servers, scale to zero, and pay only when it runs. Thanks for watching.",
+      "score": 0.952
+    }
+  ],
+  "passed": true
+}
