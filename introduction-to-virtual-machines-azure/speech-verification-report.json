@@ -1,13 +1,13 @@
 {
-  "file": "out/azure-vms-final/film.mp4",
+  "file": "out/v2-final/film.mp4",
   "model": "tiny",
-  "words_detected": 402,
-  "transcript": "Every app you use in every website you visit probably runs on a virtual machine. So what exactly is a virtual machine and how does Microsoft Azure let you create one in minutes? In the old days, one physical server ran one operating system and one application. Most of its power sad idle and buying new hardware took weeks. The breakthrough was virtualization. Software Carves, one powerful physical machine into several independent computers, and each one is called a virtual machine. The magic ingredient is the hypervisor. It sits between the hardware and the virtual machines fairly sharing CPU time, memory and storage, while keeping every VM isolated. To the software running on it, a virtual machine feels completely real. It boots its own operating system, windows or Linux, and sees its own virtual CPU, memory, disks and network cart. Instead of buying that physical machine, you can rent a slice of one in the cloud. That is what Azure Virtual Machines offer. Microsoft runs the hardware in its data centers and you create VMs on demand. This model is called infrastructure as a service. Azure provides the computing building blocks, virtual machines, storage and networking, and you decide what to run on them. Azure Virtual Machines come in many sizes. General Purpose Machines Balance CPU and Memory. Compute, Memory, Storage, and GPU optimized sizes cover heavier workloads. And burstable B -Series Machines are perfect for light, occasional jobs. Creating one is simple. In the Azure Portal, pick an image such as Ubuntu or Windows Server, choose a size, and open the right network ports. A few minutes later, your VM is running. Each VM plugs into a virtual network. A network security group works like a firewall, deciding exactly which ports are open. You can keep a machine private or attach a public IP address to reach it from the internet. Need more power? At more VMs are used virtual machine scale sets to grow automatically with demand. Spread them across availability zones, and your app keeps running even if one data center fails. You pay only while a machine is running and compute charges stop the moment you deallocated. For steady workloads, reservations cut the price even further. So a virtual machine is a software computer created by a high -proviser that you can launch in minutes and scale to anything. On Azure, the data center is yours on demand.",
+  "words_detected": 400,
+  "transcript": "Every app you use in every website you visit probably runs on a virtual machine. So what exactly is a virtual machine? And how does Microsoft Azure let you create one in minutes? In the old days, one physical server ran one operating system and one application. Most of its power sad idle and buying new hardware took weeks. The breakthrough was virtualization. Software carbs one powerful physical machine into several independent computers, and each one is called a virtual machine. The magic ingredient is the hypervisor. It sits between the hardware and the virtual machines fairly sharing CPU time, memory, and storage while keeping every VM isolated. To the software running on it, a virtual machine feels completely real. It boots its own operating system, windows or Linux, and sees its own virtual CPU, memory, disks, and network cart. Instead of buying that physical machine, you can rent a slice of one in the cloud. That is what Azure Virtual Machine's offer. Microsoft runs the hardware in its data centers and you create VMs on demand. This model is called infrastructure as a service. Azure provides the computing building blocks, virtual machines, storage and networking, and you decide what to run on them. Azure Virtual Machine's come in many sizes. General Purpose Machines Balance CPU and Memory. Compute, memory, storage, and GPU optimized sizes cover heavier workloads. In burstable B -series machines are perfect for light, occasional jobs. Creating one is simple. In the Azure portal, pick an image such as Ubuntu or Windows Server, choose a size, and open the right network ports. A few minutes later, your VM is running. Each VM plugs into a virtual network. A network security group works like a firewall, deciding exactly which ports are open. You can keep a machine private or attach a public IP address to reach it from the internet. Need more power? At more VMs, or use virtual machine scale sets to grow automatically with demand. Spread them across availability zones, and your app keeps running even if one data center fails. You pay only while a machine is running, and compute charges stop the moment you for steady workloads, reservations cut the price even further. So a virtual machine is a software computer created by a hypervisor that you can launch in minutes and scale to anything. On Azure, the Data Center is yours on demand.",
   "lines": [
     {
       "at": 0.36666666666666664,
       "expected": "Every app you use and every website you visit probably runs on a virtual machine. So what exactly is a virtual machine, and how does Microsoft Azure let you create one in minutes?",
-      "heard": "Every app you use in every website you visit probably runs on a virtual machine. So what exactly is a virtual machine and how does Microsoft Azure let you create one in minutes?",
+      "heard": "Every app you use in every website you visit probably runs on a virtual machine. So what exactly is a virtual machine? And how does Microsoft Azure let you create one in minutes?",
       "score": 0.9696969696969697
     },
     {
@@ -19,26 +19,26 @@
     {
       "at": 20.733333333333334,
       "expected": "The breakthrough was virtualization. Software carves one powerful physical machine into several independent computers, and each one is called a virtual machine.",
-      "heard": "The breakthrough was virtualization. Software Carves, one powerful physical machine into several independent computers, and each one is called a virtual machine.",
-      "score": 1.0
+      "heard": "The breakthrough was virtualization. Software carbs one powerful physical machine into several independent computers, and each one is called a virtual machine.",
+      "score": 0.9545454545454546
     },
     {
       "at": 30.533333333333335,
       "expected": "The magic ingredient is the hypervisor. It sits between the hardware and the virtual machines, fairly sharing CPU time, memory and storage, while keeping every VM isolated.",
-      "heard": "The magic ingredient is the hypervisor. It sits between the hardware and the virtual machines fairly sharing CPU time, memory and storage, while keeping every VM isolated.",
+      "heard": "The magic ingredient is the hypervisor. It sits between the hardware and the virtual machines fairly sharing CPU time, memory, and storage while keeping every VM isolated.",
       "score": 1.0
     },
     {
       "at": 42.6,
       "expected": "To the software running on it, a virtual machine feels completely real. It boots its own operating system, Windows or Linux, and sees its own virtual CPU, memory, disks and network card.",
-      "heard": "To the software running on it, a virtual machine feels completely real. It boots its own operating system, windows or Linux, and sees its own virtual CPU, memory, disks and network cart.",
+      "heard": "To the software running on it, a virtual machine feels completely real. It boots its own operating system, windows or Linux, and sees its own virtual CPU, memory, disks, and network cart.",
       "score": 0.96875
     },
     {
       "at": 55.53333333333333,
       "expected": "Instead of buying that physical machine, you can rent a slice of one in the cloud. That is what Azure Virtual Machines offer. Microsoft runs the hardware in its datacenters, and you create VMs on demand.",
-      "heard": "Instead of buying that physical machine, you can rent a slice of one in the cloud. That is what Azure Virtual Machines offer. Microsoft runs the hardware in its data centers and you create VMs on demand.",
-      "score": 0.9722222222222222
+      "heard": "Instead of buying that physical machine, you can rent a slice of one in the cloud. That is what Azure Virtual Machine's offer. Microsoft runs the hardware in its data centers and you create VMs on demand.",
+      "score": 0.9444444444444444
     },
     {
       "at": 67.56666666666666,
@@ -49,38 +49,38 @@
     {
       "at": 78.56666666666666,
       "expected": "Azure virtual machines come in many sizes. General purpose machines balance CPU and memory. Compute, memory, storage and GPU optimized sizes cover heavier workloads. And burstable B series machines are perfect for light, occasional jobs.",
-      "heard": "Azure Virtual Machines come in many sizes. General Purpose Machines Balance CPU and Memory. Compute, Memory, Storage, and GPU optimized sizes cover heavier workloads. And burstable B -Series Machines are perfect for light, occasional jobs.",
-      "score": 1.0
+      "heard": "Azure Virtual Machine's come in many sizes. General Purpose Machines Balance CPU and Memory. Compute, memory, storage, and GPU optimized sizes cover heavier workloads. In burstable B -series machines are perfect for light, occasional jobs.",
+      "score": 0.9428571428571428
     },
     {
       "at": 95.5,
       "expected": "Creating one is simple. In the Azure portal, pick an image such as Ubuntu or Windows Server, choose a size, and open the right network ports. A few minutes later, your VM is running.",
-      "heard": "Creating one is simple. In the Azure Portal, pick an image such as Ubuntu or Windows Server, choose a size, and open the right network ports. A few minutes later, your VM is running.",
+      "heard": "Creating one is simple. In the Azure portal, pick an image such as Ubuntu or Windows Server, choose a size, and open the right network ports. A few minutes later, your VM is running.",
       "score": 1.0
     },
     {
       "at": 107.76666666666667,
       "expected": "Each VM plugs into a virtual network. A network security group works like a firewall, deciding exactly which ports are open. You can keep a machine private, or attach a public IP address to reach it from the internet.",
-      "heard": "Each VM plugs into a virtual network. A network security group works like a firewall, deciding exactly which ports are open. You can keep a machine private or attach a public IP address to reach it from the",
-      "score": 0.9743589743589743
+      "heard": "Each VM plugs into a virtual network. A network security group works like a firewall, deciding exactly which ports are open. You can keep a machine private or attach a public IP address to reach it from the internet.",
+      "score": 1.0
     },
     {
       "at": 121.5,
       "expected": "Need more power? Add more VMs, or use Virtual Machine Scale Sets to grow automatically with demand. Spread them across availability zones, and your app keeps running even if one datacenter fails.",
-      "heard": "Need more power? At more VMs are used virtual machine scale sets to grow automatically with demand. Spread them across availability zones, and your app keeps running even if one data center fails.",
-      "score": 0.875
+      "heard": "Need more power? At more VMs, or use virtual machine scale sets to grow automatically with demand. Spread them across availability zones, and your app keeps running even if one data center fails.",
+      "score": 0.9375
     },
     {
       "at": 133.8,
       "expected": "You pay only while a machine is running, and compute charges stop the moment you deallocate it. For steady workloads, reservations cut the price even further.",
-      "heard": "You pay only while a machine is running and compute charges stop the moment you deallocated. For steady workloads, reservations cut the price even further.",
+      "heard": "You pay only while a machine is running, and compute charges stop the moment you for steady workloads, reservations cut the price even further.",
       "score": 0.9230769230769231
     },
     {
       "at": 143.5,
       "expected": "So a virtual machine is a software computer, created by a hypervisor, that you can launch in minutes and scale to anything. On Azure, the datacenter is yours, on demand.",
-      "heard": "So a virtual machine is a software computer created by a high -proviser that you can launch in minutes and scale to anything. On Azure, the data center is yours on demand.",
-      "score": 0.9333333333333333
+      "heard": "So a virtual machine is a software computer created by a hypervisor that you can launch in minutes and scale to anything. On Azure, the Data Center is yours on demand.",
+      "score": 0.9666666666666667
     }
   ],
   "passed": true
