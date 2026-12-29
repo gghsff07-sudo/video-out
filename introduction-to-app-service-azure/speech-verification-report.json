@@ -1,0 +1,115 @@
+{
+  "file": "out/app-service-final/film-mastered.mp4",
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "avg_frame_rate": "30/1",
+    "duration": "141.666667",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "avg_frame_rate": "0/0",
+    "duration": "141.700000"
+  },
+  "bytes": 18804492,
+  "transcript": "every great app needs a home a place iran to grow and to stay on line around the clock this is azure app service let's take a quick tour traditionally posting a web of mid buying servers patching operating systems configuring load balancers and hoping nothing breaks it to in the morning ap service changes that it's a platform as a service that host your web apps rest a p eyes and mobile baggins without you managing a single server user for a company website a customer portal arrest a p i behind your mobile app or an internal to bring your favorite stack dot net java node python or p h p or run a custom docker container on linux or windows need data connect to azure sequel database cosmos the be or blob storage and app service injects the connection string for you deploying is simple push your code from get hub visual studio code where the azure seelye app service builds it runs it and gives you will live https u r l and seconds connect get have actions and every commit is built tested and deployed automatically bring your own domain get a free managed ssl certificate and schedule automatic backups not ready for primetime deployed to a staging slot test it with real production settings been swap it into production zero downtime and instant rollback if anything goes wrong when traffic spikes apps absorbed scales scale up for more power or skill out more instances and with auto scale it grows and shrinks on it's own security is in https everywhere easy authentication in integration with as your keyboard and with application insights you can watch every request every failure in every slow dependency in real time everything runs inside an app service point that's the set of compute resources that defines your pricing tear from a free dev tear up the isolated hosting for mission critical workloads azure up service focus on your code and let azure handle the rest",
+  "lines": [
+    {
+      "at": 0.7,
+      "expected": "Every great app needs a home. A place to run, to grow, and to stay online, around the clock.",
+      "heard": "every great app needs a home a place iran to grow and to stay on line around the clock",
+      "score": 0.8421052631578947
+    },
+    {
+      "at": 7.8,
+      "expected": "This is Azure App Service. Let's take a quick tour.",
+      "heard": "this is azure app service let's take a quick tour",
+      "score": 1
+    },
+    {
+      "at": 12.266666666666667,
+      "expected": "Traditionally, hosting a web app meant buying servers, patching operating systems, configuring load balancers, and hoping nothing breaks at two in the morning.",
+      "heard": "traditionally posting a web of mid buying servers patching operating systems configuring load balancers and hoping nothing breaks it to in the morning",
+      "score": 0.782608695652174
+    },
+    {
+      "at": 22.2,
+      "expected": "App Service changes that. It's a platform as a service that hosts your web apps, REST APIs, and mobile back ends, without you managing a single server.",
+      "heard": "ap service changes that it's a platform as a service that host your web apps rest a p eyes and mobile baggins without you managing a single server",
+      "score": 0.8214285714285714
+    },
+    {
+      "at": 32.333333333333336,
+      "expected": "Use it for a company website, a customer portal, a REST API behind your mobile app, or an internal tool.",
+      "heard": "user for a company website a customer portal arrest a p i behind your mobile app or an internal to",
+      "score": 0.75
+    },
+    {
+      "at": 40.166666666666664,
+      "expected": "Bring your favorite stack. .NET, Java, Node, Python, or PHP. Or run a custom Docker container on Linux or Windows.",
+      "heard": "bring your favorite stack dot net java node python or p h p or run a custom docker container on linux or windows",
+      "score": 0.95
+    },
+    {
+      "at": 50.36666666666667,
+      "expected": "Need data? Connect to Azure SQL Database, Cosmos DB, or Blob Storage, and App Service injects the connection string for you.",
+      "heard": "need data connect to azure sequel database cosmos the be or blob storage and app service injects the connection string for you",
+      "score": 0.9047619047619048
+    },
+    {
+      "at": 59.43333333333333,
+      "expected": "Deploying is simple. Push your code from GitHub, Visual Studio Code, or the Azure CLI. App Service builds it, runs it, and gives you a live HTTPS URL in seconds.",
+      "heard": "deploying is simple push your code from get hub visual studio code where the azure seelye app service builds it runs it and gives you will live https u r l and seconds",
+      "score": 0.8
+    },
+    {
+      "at": 71.5,
+      "expected": "Connect GitHub Actions, and every commit is built, tested, and deployed automatically.",
+      "heard": "connect get have actions and every commit is built tested and deployed automatically",
+      "score": 0.9166666666666666
+    },
+    {
+      "at": 77.83333333333333,
+      "expected": "Bring your own domain, get a free managed SSL certificate, and schedule automatic backups.",
+      "heard": "bring your own domain get a free managed ssl certificate and schedule automatic backups",
+      "score": 1
+    },
+    {
+      "at": 84.5,
+      "expected": "Not ready for prime time? Deploy to a staging slot, test it with real production settings, then swap it into production. Zero downtime, and instant rollback if anything goes wrong.",
+      "heard": "not ready for primetime deployed to a staging slot test it with real production settings been swap it into production zero downtime and instant rollback if anything goes wrong",
+      "score": 0.8666666666666667
+    },
+    {
+      "at": 96.06666666666666,
+      "expected": "When traffic spikes, App Service scales. Scale up for more power, or scale out to more instances. And with autoscale, it grows and shrinks on its own.",
+      "heard": "when traffic spikes apps absorbed scales scale up for more power or skill out more instances and with auto scale it grows and shrinks on it's own",
+      "score": 0.7777777777777778
+    },
+    {
+      "at": 105.9,
+      "expected": "Security is built in. HTTPS everywhere, easy authentication, and integration with Azure Key Vault. And with Application Insights, you can watch every request, every failure, and every slow dependency in real time.",
+      "heard": "security is in https everywhere easy authentication in integration with as your keyboard and with application insights you can watch every request every failure in every slow dependency in real time",
+      "score": 0.8125
+    },
+    {
+      "at": 120.53333333333333,
+      "expected": "Everything runs inside an App Service plan. That's the set of compute resources that defines your pricing tier, from a free dev tier up to isolated hosting for mission critical workloads.",
+      "heard": "everything runs inside an app service point that's the set of compute resources that defines your pricing tear from a free dev tear up the isolated hosting for mission critical workloads",
+      "score": 0.875
+    },
+    {
+      "at": 132.03333333333333,
+      "expected": "Azure App Service. Focus on your code, and let Azure handle the rest.",
+      "heard": "azure up service focus on your code and let azure handle the rest",
+      "score": 0.9230769230769231
+    }
+  ],
+  "passed": true
+}
